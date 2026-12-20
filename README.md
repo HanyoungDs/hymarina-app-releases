@@ -20,6 +20,10 @@ Android 7.0 이상에서 사용 환경에 맞는 APK를 다운로드하세요.
 
 이 릴리스의 APK 4개는 Android 디버그 인증서로 서명되어 있습니다. 기기에 설치된 앱과 APK의 서명이 다르면 업데이트를 설치할 수 없습니다. 기존 배포 경로에서 업데이트를 확인하세요.
 
-## iOS
+## iOS 3.0 (TestFlight)
 
-이번 릴리스에는 iPhone 및 iPad용 설치 파일이 없습니다. 위 APK는 Android용이며, 이 저장소에서 iOS 앱을 설치할 수 없습니다.
+iPhone은 iOS 16.0 이상, iPad는 iPadOS 16.0 이상이 필요합니다.
+
+1. 기기에서 [TestFlight 앱](https://apps.apple.com/kr/app/testflight/id899247664)을 설치합니다.
+2. [하이마리나 TestFlight 공개 초대 링크](https://testflight.apple.com/join/FQ9ntntJ?v=3.0)를 열고 **TestFlight에서 보기**를 탭합니다.
+3. TestFlight에서 초대를 **수락**한 뒤 하이마리나 옆의 **설치**를 탭합니다.
